@@ -1,0 +1,17 @@
+{
+  "schema": "alexandria.source.v1",
+  "project": "fog",
+  "id": "name-memo-a",
+  "title": "雾线实验课 · 命名说明甲",
+  "body": "【原创虚构教学习题，不代表真实课程】\n第四条：文件需命名为「课号-作品」。\n其余事项另作说明。",
+  "facts": [
+    {
+      "concept": "naming",
+      "version": "v2",
+      "start": "2031-02-10",
+      "end": null,
+      "value": "课号-作品",
+      "quote": "第四条：文件需命名为「课号-作品」。"
+    }
+  ]
+}
